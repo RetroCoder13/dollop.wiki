@@ -1,1 +1,2 @@
-Welcome to the java-programming-language wiki!
+Welcome to the Java Programming Language wiki!
+You can find the documentation here 
